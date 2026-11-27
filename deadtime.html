@@ -3,73 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>Dead Time | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			
-
-            <a href="combatproject.html">Combat Project</a>
-
-			<a href="startempest.html">Star Tempest Studios</a>
-			<a href="projectspearhead.html">Project Spearhead</a>
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-
-    </div>
-    <div class="container">
-        <h1>Dead Time</h1>
-        <h3>Zombie Wave-Based Survival Game | Unreal Engine 5 | Blueprints</h3>
-        
-        <div id="overview" class="section">
-            <h2>Project Overview</h2>
-            <p>Dead Time is a Zombie Wave-Based Survival game in which players can manipulate time using either the Time Gun to slow down enemies or their Rewind ability to travel back in time to gain an advantageous position to eliminate their enemies.</p>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">04 / ACADEMIC PROJECT · 6 MEMBERS</p>
+                <h1>Dead <em>Time</em></h1>
+                <p>A zombie wave-survival game where players slow enemies with a time laser or reposition through rewind abilities.</p>
+                <dl class="detail-meta"><div><dt>Role</dt><dd>Gameplay / Systems Programmer</dd></div><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Tools</dt><dd>Blueprints / Game Instance</dd></div><div><dt>Genre</dt><dd>Wave survival</dd></div></dl>
+            </div>
+            <div class="detail-hero-media"><img src="09aaaa_f8f5cb81f7d14d5795eeab01b9036606~mv2.gif" alt="Dead Time gameplay"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#overview">Overview <span>01</span></a><a href="#laser">Time laser <span>02</span></a><a href="#save">Save system <span>03</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="overview"><div class="detail-panel-heading"><h2>Project overview</h2><span>Gameplay systems</span></div><div class="detail-panel-body"><div class="feature-list"><div class="feature-item"><span>01</span><h3>Time laser</h3><p>An emitter damages and slows enemies while the fire state is active.</p></div><div class="feature-item"><span>02</span><h3>Persistent state</h3><p>Runtime variables are saved and restored through the Game Instance.</p></div><div class="feature-item"><span>03</span><h3>Wave survival</h3><p>Blueprint systems support the player-versus-zombie loop.</p></div><div class="feature-item"><span>04</span><h3>Team implementation</h3><p>Gameplay features delivered by a six-person academic team.</p></div></div></div></section>
+                <section class="detail-panel" id="laser"><div class="detail-panel-heading"><h2>Time laser mechanic</h2><span>Emitter + damage</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/slw2gl70/" title="Time laser Blueprint" loading="lazy"></iframe><p>When “Fire Laser” becomes true, the emitter activates, damages targets at its end point, and slows enemies.</p></div></section>
+                <section class="detail-panel" id="save"><div class="detail-panel-heading"><h2>Save and load mechanic</h2><span>Game Instance</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/mwgd262d/" title="Save and load Blueprint" loading="lazy"></iframe><p>Save calls store runtime variables in the Game Instance. Load calls restore the same state for the active session.</p></div></section>
+            </div>
         </div>
-        
-        <div id="features" class="section">
-            <h2>Developed Features</h2>
-            <ul>
-                <li>Developed in Unreal Engine 5 using Blueprints</li>
-                <li>Time Gun mechanic</li>
-		<li>Saving and Loading Data</li>
-            </ul>
-        </div>
-        
-        <div id="media" class="section">
-
-
-<h2>Time Laser Mechanic</h2>
-<iframe src="https://blueprintue.com/render/slw2gl70/" scrolling="no" allowfullscreen width="1000" height="700" frameborder="0"></iframe>
-<p>When the variable "Fire Laser" becomes true, run Fire Laser logic. The laser itself is an emitter which applies damage at the end of it and also slows down enemies.</p>
-
-<h2>Save/Load Mechanic</h2>
-<iframe src="https://blueprintue.com/render/mwgd262d/" scrolling="no" allowfullscreen width="1000" height="700" frameborder="0"></iframe>
-<p>When the save function is called, all current variables are saved to the Game Instance. When the Load function is called, this saved information is loaded from the game instance.</p>
-        </div>
-    </div>
-
-
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

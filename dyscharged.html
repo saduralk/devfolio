@@ -3,69 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
-	<link rel="stylesheet" href="styles.css">
-    	<link rel="icon" href="favicon.png" type="image/png">
-    </head>
+    <title>Dyscharged | Karlo Sadural</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.png" type="image/png">
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			
-            <a href="combatproject.html">Combat Project</a>
-
-			<a href="startempest.html">Star Tempest Studios</a>
-			<a href="projectspearhead.html">Project Spearhead</a>
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Dyscharged</h1>
-        <h3>2.5D RPG | Unreal Engine 5 | Blueprints | C++ | Scrap Metal Studios</h3>
-        
-        <div id="overview" class="section">
-            <h2>Project Overview</h2>
-            <p>Dyscharged is a 2.5D post apocalpytic RPG currently being developed by a team of 10.</p>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">ARCHIVE · SCRAP METAL STUDIOS</p>
+                <h1><em>Dyscharged</em></h1>
+                <p>A 2.5D post-apocalyptic RPG with C++ dialogue foundations, item interaction, and data-table-driven content.</p>
+                <dl class="detail-meta"><div><dt>Role</dt><dd>Gameplay Programmer</dd></div><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Tools</dt><dd>C++ / Blueprints / GitHub</dd></div><div><dt>Genre</dt><dd>2.5D RPG</dd></div></dl>
+            </div>
+            <div class="detail-hero-media"><img src="09aaaa_8c39d685f3d54ecaa868b9be5ee702de~mv2.gif" alt="Dyscharged gameplay"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#overview">Overview <span>01</span></a><a href="#cpp">C++ dialogue <span>02</span></a><a href="#widget">Widget logic <span>03</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="overview"><div class="detail-panel-heading"><h2>Developed features</h2><span>Technical foundation</span></div><div class="detail-panel-body"><div class="feature-list"><div class="feature-item"><span>01</span><h3>C++ foundation</h3><p>A primitive dialogue framework implemented in C++.</p></div><div class="feature-item"><span>02</span><h3>Item interaction</h3><p>World interactions expose dialogue and item behavior.</p></div><div class="feature-item"><span>03</span><h3>Data-driven content</h3><p>Dialogue data is loaded from Unreal data tables.</p></div><div class="feature-item"><span>04</span><h3>Team workflow</h3><p>Systems integrated with a 2.5D RPG team pipeline.</p></div></div></div></section>
+                <section class="detail-panel" id="cpp"><div class="detail-panel-heading"><h2>C++ talk function</h2><span>Interaction</span></div><div class="detail-media"><img src="screenshot.png" alt="C++ talk function implementation"></div><div class="detail-panel-body"><p>Pressing the F input action runs a talk function that validates player range before allowing dialogue with an NPC.</p></div></section>
+                <section class="detail-panel" id="widget"><div class="detail-panel-heading"><h2>Dialogue widget logic</h2><span>Blueprint + C++</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/oswgjcrf/" title="Dyscharged dialogue Blueprint" loading="lazy"></iframe><p>Custom C++ widget events display questions and update dialogue state in the user interface.</p></div></section>
+            </div>
         </div>
-        
-        <div id="features" class="section">
-            <h2>Developed Features</h2>
-            <ul>
-                <li>Primitive Foundation for Dialogue in C++</li>
-                <li>Item Interaction</li>
-                <li>Data-driven dialogue system; data comes from table</li>
-
-            </ul>
-        </div>
-        
-        <div id="media" class="section">
-
-<h2>C++ Talk Function</h2>
-<img src="screenshot.png" width="1000" height="515">
-<p>When the Input action, F, for "Talk" is pressed, the function runs. It checks if the player is in range to talk to an NPC, and if it does, the logic continues.</p>
-
-<h2>Dialogue Blueprint Logic</h2>
-<iframe src="https://blueprintue.com/render/oswgjcrf/" scrolling="no" allowfullscreen width="1000" height="700" frameborder="0"></iframe>
-<p>Event Show and Event Update Questions are custom defined events in the customized C++ class for this Widget Blueprint.</p>
-        </div>
-    </div>
-
-
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

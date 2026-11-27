@@ -3,78 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>Top Fighter | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			
-            <a href="combatproject.html">Combat Project</a>
-
-			<a href="startempest.html">Star Tempest Studios</a>
-			<!-- <a href="projectspearhead.html">Project Spearhead</a> -->
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Top Fighter</h1>
-        <h3>2D Fighting Game | Unreal Engine 5 | Blueprints</h3>
-        
-        <div id="overview" class="section">
-            <h2>Project Overview</h2>
-            <p>Top Fighter is a 2D fighting game featuring multiple character and stage options.</p>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">ARCHIVE · SOLO PROJECT</p>
+                <h1>Top <em>Fighter</em></h1>
+                <p>A 2D fighting game featuring character selection, local multiplayer, persistent selections, combat, and a functional settings menu.</p>
+                <dl class="detail-meta"><div><dt>Role</dt><dd>Solo Game Programmer</dd></div><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Tools</dt><dd>Blueprints / GitHub</dd></div><div><dt>Genre</dt><dd>2D fighting</dd></div></dl>
+            </div>
+            <div class="detail-hero-media"><img src="09aaaa_5485201af15e4788986d7d8da0fc0be9~mv2.gif" alt="Top Fighter gameplay"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#overview">Overview <span>01</span></a><a href="#select">Selection <span>02</span></a><a href="#combat">Combat <span>03</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="overview"><div class="detail-panel-heading"><h2>Project overview</h2><span>Local multiplayer</span></div><div class="detail-panel-body"><div class="feature-list"><div class="feature-item"><span>01</span><h3>Character and stage selection</h3><p>Selections persist into gameplay levels.</p></div><div class="feature-item"><span>02</span><h3>Local multiplayer</h3><p>Two players share a single screen and controller setup.</p></div><div class="feature-item"><span>03</span><h3>Persistent state</h3><p>Data tables and the Game Instance carry selections between levels.</p></div><div class="feature-item"><span>04</span><h3>Game feel</h3><p>Combat is centered on responsive, readable 2D interactions.</p></div></div></div></section>
+                <section class="detail-panel" id="select"><div class="detail-panel-heading"><h2>Character selection</h2><span>Game Instance</span></div><div class="detail-media"><img src="Screenshot 2025-03-31 145431.png" alt="Top Fighter dojo stage"></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/504dfg_7/" title="Character selection Blueprint" loading="lazy"></iframe><p>Character buttons store Animation Blueprint data in the Game Instance for use by every level.</p></div></section>
+                <section class="detail-panel" id="combat"><div class="detail-panel-heading"><h2>Multiplayer and combat setup</h2><span>Level and player Blueprints</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/vuunwp56/" title="Local multiplayer setup Blueprint" loading="lazy"></iframe><iframe class="code-embed" src="https://blueprintue.com/render/gj7l55br/" title="Combat Blueprint" loading="lazy"></iframe></div></section>
+            </div>
         </div>
-        
-        <div id="features" class="section">
-            <h2>Key Features</h2>
-            <ul>
-                <li>Blueprint scripted</li>
-                <li>Local, same screen multiplayer</li>
-                <li>Persistent variables from level to level using Data Tables and Game Instance</li>
-		<li>Functional settings menu</li>
-		<li>2D Combat with a focus on Game Feel</li>
-            </ul>
-        </div>
-        
-        <div id="media" class="section">
-            
-<h2>Dojo Level</h2>
-<img src="Screenshot 2025-03-31 145431.png" width="700" height="415">
-
-<h2>Character Select</h2>
-<iframe src="https://blueprintue.com/render/504dfg_7/" scrolling="no" allowfullscreen frameborder="0" width="1000" height="700"></iframe>
-<p>When one character button is clicked, the character data, which is its Animation Blueprint, is saved to the game instance, which can be referenced and used in all levels throughout the game.</p>
-
-
-<h2>Beginning of Game Logic, Multiplayer</h2>
-<iframe src="https://blueprintue.com/render/vuunwp56/" scrolling="no" allowfullscreen width="1000" height="700" frameborder="0"></iframe>
-<p>Local Multiplayer logic is handled in the level blueprint. Both player animation blueprints are set based on the same value from the game instance, which is set from the character select screen.</p>
-
-<h2>Combat Logic</h2>
-<iframe src="https://blueprintue.com/render/gj7l55br/" scrolling="no" allowfullscreen width="1000" height="700" frameborder="0"></iframe>
-<p>Local Multiplayer combat for bother player 1 and 2 logic is handled in the player blueprint.</p>
-        </div>
-    </div>
-
-
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

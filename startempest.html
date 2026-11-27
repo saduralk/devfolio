@@ -3,87 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>Star Tempest Studios | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			
-			<a href="combatproject.html">Combat Project</a>
-
-			<a href="startempest.html">Star Tempest Studios</a>
-			<!-- <a href="projectspearhead.html">Project Spearhead</a> -->
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Star Tempest Studios</h1>
-        <h3>2D Platformer | Unreal Engine 5 | Blueprints | WIP</h3>
-	<h3><small>Scripting core gameplay systems as a volunteer programmer for an unannounced platformer.</small></h3>
-	<h3><small>Blueprint Dialogue System | Inventory Actor Component | Player Vehicles | Saving/Loading</small></p>
-	
-        
-        <!-- <div id="overview" class="section">
-            <h2>Project Overview</h2>
-            <p>Volunteering as a Game Programmer on an Untitled Platformer Game at Star Tempest Studios, scripting in Blueprints.</p>
-        </div> -->
-        
-        <!-- <div id="features" class="section">
-            <h2>Key Features</h2>
-            <ul>
-                <li></strong>Designer-friendly <strong>dialogue system</strong></li>
-                <li>Scalable, component-based <strong>inventory system</strong></li>
-                <li>Movement logic for <strong>3 distinct vehicle types (Mount, Hovercraft, Snowboard)</strong></li>
-            </ul>
-        </div> -->
-        
-        <div id="media" class="section">
-            <!-- <h2>Gameplay showcase</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZetHSbXZKD8?si=W_Zcdhpg7KIwxIxU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
-
-<h2>Dialogue System - Blueprint Scripted</h2>
-<!-- <iframe src="https://blueprintue.com/render/qd7mwx8d/" scrolling="no" allowfullscreen width="1000" height="715" frameborder="0"></iframe> -->
-<h3>Result: </h3>
-<a href="startempest.html"><img src="dialoguegif.gif" width="800"></a>
-<h3>How it works:</h3>
-	<li>Player presses E next to an NPC</li>
-	<li>NPC actor passes dialogue info (data table) to widget</li>
-	<li>Widget reads data table info onto screen</li>
-<h2>Widget Reads the Data Table Information</h2>
-<iframe src="https://blueprintue.com/render/4qjpdqnt/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-<h2>Loading/Saving an Inventory</h2>
-<h3>How it works:</h3>
-	<li>The game starts, the function is called.</li>
-	<li>The widget checks for save files.</li>
-	<li>If it finds one, it loads its brush and name.</li>
-	<li>Sets image to brush, and text in widget to weapon name.</li>
-<iframe src="https://blueprintue.com/render/teugmsji/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-<h2>Player Mounting Vehicles</h2>
-<h3>Result:</h3>
-<img src="ezgif-113fc91c9bd9e6d8.gif" width="800">
-<h3>How it works:</h3>
-	<li>When the player lands, line trace goes down 500 pixels.</li>
-	<li>It looks for object of type "Hovecraft."</li>
-	<li>If it finds one, it gets its variable "E_MountType," which is Triceratops, Hovercraft, or Snowboard.</li>
-	<li>If it's Hovercraft or Snowboard, it executes an interface message to set pawn class to Hovercraft or Snowboard respectively.</li>
-<iframe src="https://blueprintue.com/render/u-zntb7r/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">02 / TEAM PROJECT · 19 MEMBERS</p>
+                <h1>Star Tempest <em>Systems</em></h1>
+                <p>Volunteer programming for an unannounced 2D platformer, building designer-facing dialogue, reusable inventory components, vehicle selection, and save/load workflows.</p>
+                <dl class="detail-meta"><div><dt>Role</dt><dd>Game Programmer / Technical Designer</dd></div><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Tools</dt><dd>Blueprints / GitHub</dd></div><div><dt>Status</dt><dd>Work in progress</dd></div></dl>
+            </div>
+            <div class="detail-hero-media"><img src="ezgif-113fc91c9bd9e6d8.gif" alt="Star Tempest vehicle gameplay"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#dialogue">Dialogue <span>01</span></a><a href="#inventory">Inventory <span>02</span></a><a href="#vehicles">Vehicles <span>03</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="dialogue"><div class="detail-panel-heading"><h2>Designer-facing dialogue</h2><span>Data table</span></div><div class="detail-media"><img src="dialoguegif.gif" alt="NPC dialogue demonstration"></div><div class="detail-panel-body"><ol><li>The player presses E near an NPC.</li><li>The NPC passes dialogue information to the widget.</li><li>The widget reads and presents data-table content.</li></ol><iframe class="code-embed" src="https://blueprintue.com/render/4qjpdqnt/" title="Dialogue data-table widget Blueprint" loading="lazy"></iframe></div></section>
+                <section class="detail-panel" id="inventory"><div class="detail-panel-heading"><h2>Inventory load and save</h2><span>Persistence</span></div><div class="detail-panel-body"><p>The inventory widget initializes during play, searches for an existing save, and restores the item's brush and display name. This keeps UI presentation separate from underlying item state.</p><iframe class="code-embed" src="https://blueprintue.com/render/teugmsji/" title="Inventory loading and saving Blueprint" loading="lazy"></iframe></div></section>
+                <section class="detail-panel" id="vehicles"><div class="detail-panel-heading"><h2>Component-driven vehicles</h2><span>Player movement</span></div><div class="detail-media"><img src="ezgif-113fc91c9bd9e6d8.gif" alt="Mounting and vehicle movement demonstration"></div><div class="detail-panel-body"><p>When the player lands, a downward trace identifies a mount. The detected mount type is resolved through an enum, then an interface message changes the controlled pawn to the Triceratops, Hovercraft, or Snowboard implementation.</p><iframe class="code-embed" src="https://blueprintue.com/render/u-zntb7r/" title="Vehicle mounting Blueprint" loading="lazy"></iframe></div></section>
+            </div>
+        </div>
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

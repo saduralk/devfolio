@@ -3,153 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>Periscope Training Simulation | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			<a href="combatproject.html">Combat Project</a>
-			<a href="startempest.html">Star Tempest Studios</a>
-			<!-- <a href="projectspearhead.html">Project Spearhead</a> -->
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Submarine Periscope Training Simulation</h1>
-        <h3>Blueprints | JetBrains Rider C++ | UMG | Graphics Programming | UAT</h3>
-         <div class="section"><h2>Slideshow (Hover to Pause)</h2>
-            <div class="slideshow-container" onmouseover="pauseSlides()" onmouseout="resumeSlides()">
-
-<div class="mySlides fade">
-  <div class="numbertext">1 / 6</div>
-  <img src="Submarine Periscope Simulation.gif" style="height: 600px; width: 1000px;">
-  <div class="text">Demonstration (no audio)</div>
-</div>
-
-<div class="mySlides fade">
-  <div class="numbertext">2 / 6</div>
-<iframe width="1000px" height="600px" src="https://www.youtube.com/embed/kpU2El9xBIc?si=nlbzNBi0kgPxNUmx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
-<div class="text">Demonstration (audio)</div>
-</div>
-
-<div class="mySlides fade">
-  <div class="numbertext">3 / 6</div>
-  <img src="Screenshot 2026-04-06 183843.png" style="width:100%">
-  <div class="text">Structure Part 1</div>
-</div>
-
-<div class="mySlides fade">
-  <div class="numbertext">4 / 6</div>
-  <img src="Screenshot 2026-04-06 184137.png" style="width: 1000px; height: 400px;">
-  <div class="text">Structure Part 2</div>
-</div>
-
-<div class="mySlides fade">
-  <div class="numbertext">5 / 6</div>
-    <img src="Screenshot 2026-04-07 002507.png" style="width: 100%; height: 100%;">
-  <div class="text">Auto Tutorial Progression Logic</div>
-</div>
-
-<div class="mySlides fade">
-  <div class="numbertext">6 / 6</div>
-<iframe src="https://blueprintue.com/render/nsz4p2nb/" scrolling="no" allowfullscreen frameborder="0" style="width: 1000px; height: 600px;"></iframe>
-<div class="text">Full Tutorial Widget Logic</div>
-</div>
-
-<a class="prev" onclick="plusSlides(-1)">❮</a>
-<a class="next" onclick="plusSlides(1)">❯</a>
-
-</div>
-<br>
-
-<div style="text-align:center">
-  <span class="dot" onclick="currentSlide(1)"></span> 
-  <span class="dot" onclick="currentSlide(2)"></span> 
-  <span class="dot" onclick="currentSlide(3)"></span> 
-  <span class="dot" onclick="currentSlide(4)"></span> 
-  <span class="dot" onclick="currentSlide(5)"></span> 
-  <span class="dot" onclick="currentSlide(6)"></span> 
-
-
-</div>
-         </div>
-
-
-<script>
-let slideIndex = 1;
-showSlides(slideIndex);
-
-// 1. Store the interval in a variable
-let slideTimer = setInterval(function() {
-  plusSlides(1);
-}, 3000);
-
-// 2. Function to pause the slideshow
-function pauseSlides() {
-  clearInterval(slideTimer);
-}
-
-// 3. Function to resume the slideshow
-function resumeSlides() {
-  slideTimer = setInterval(function() {
-    plusSlides(1);
-  }, 3000);
-}
-
-function plusSlides(n) {
-  showSlides(slideIndex += n);
-}
-
-function currentSlide(n) {
-  showSlides(slideIndex = n);
-}
-
-function showSlides(n) {
-  let i;
-  let slides = document.getElementsByClassName("mySlides");
-  let dots = document.getElementsByClassName("dot");
-  if (n > slides.length) {slideIndex = 1}    
-  if (n < 1) {slideIndex = slides.length}
-  for (i = 0; i < slides.length; i++) {
-    slides[i].style.display = "none";  
-  }
-  for (i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" active", "");
-  }
-  slides[slideIndex-1].style.display = "block";  
-  dots[slideIndex-1].className += " active";
-}
-</script>
-
-<div id="media" class="section"><h2>How it Works</h2>
-<p>Here's how the submarine periscope simulation works.</p>
-<li>Reads "Data Table" information based on developer defined data structure.</li>
-<li>Data Table information places the "Explanation" text onto the screen.</li>
-<li>If both boolean variables <strong>"bIsVoiceLine"</strong> and <strong>"bShowPrompt"</strong> are false, and enumeration <strong>E_SuccessCheckType</strong> is "None," the simulation requires a <strong>user input</strong> to proceed. This is the <strong>"Required Key"</strong> variable, and it waits for the <strong>user to press that key.</strong></li>
-<li>If it's valid, the simulation plays the sound variable placed in "VoiceLine."</li>
-<li>If "bShowPrompt" is true, the simulation displays a prompt on the screen, reading "Press Any Key to Continue."</li>
-<li>Enumeration E_SuccessCheckType is important for the interaction tutorial step, this could be changed if the simulation project were to continue and designers needed alternative success checks.</li>
-<li>If "bPressAnyKeytoContinue" is true and "bShowPrompt" is true, when the prompt reading "Press Any Key To Continue" appears, the user can press any keyboard button to progress in the simulation.</li>
-<li>The "Required Actor" is important for the interaction tutorial step. It checks if the actor is present in an array of actors stored in the Game Instance--this indicates the actor has been interacted with.</li>
-</div>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">01 / SERIOUS GAME · SIMULATION</p>
+                <h1>Submarine Periscope <em>Training</em></h1>
+                <p>A data-driven operator training system for guided periscope procedures, configurable success checks, voice-over playback, prompts, and interaction sequences.</p>
+                <dl class="detail-meta">
+                    <div><dt>Role</dt><dd>Systems Programmer</dd></div>
+                    <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
+                    <div><dt>Tools</dt><dd>C++ / Blueprints / UMG</dd></div>
+                    <div><dt>Specialty</dt><dd>Training &amp; instruction</dd></div>
+                </dl>
+            </div>
+            <div class="detail-hero-media"><img src="Submarine Periscope Simulation.gif" alt="Submarine periscope simulation interface"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#showcase">Showcase <span>01</span></a><a href="#data">Data system <span>02</span></a><a href="#logic">Logic <span>03</span></a><a href="#implementation">Implementation <span>04</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="showcase"><div class="detail-panel-heading"><h2>Simulation showcase</h2><span>Gameplay capture</span></div><div class="detail-media"><img src="Submarine Periscope Simulation.gif" alt="Periscope training demonstration"></div></section>
+                <section class="detail-panel" id="data"><div class="detail-panel-heading"><h2>Data-driven lesson structure</h2><span>Data tables</span></div><div class="detail-media"><img src="Screenshot 2026-04-06 183843.png" alt="Tutorial structure screenshot"></div><div class="detail-panel-body"><p>Developer-defined tutorial data controls lesson text and progression. The interface reads that information and presents it without hard-coding each instruction in presentation logic.</p></div></section>
+                <section class="detail-panel"><div class="detail-panel-heading"><h2>Progression configuration</h2><span>System structure</span></div><div class="detail-media"><img src="Screenshot 2026-04-06 184137.png" alt="Tutorial progression structure"></div></section>
+                <section class="detail-panel" id="logic"><div class="detail-panel-heading"><h2>How progression works</h2><span>Success checks</span></div><div class="detail-panel-body"><ul><li>A data table supplies explanation text and optional voice-line audio.</li><li>A required-key branch waits for a specific user input.</li><li>A prompt branch supports “Press Any Key to Continue.”</li><li>An interaction success check validates a required actor in the Game Instance interaction array.</li><li>Progression remains extensible for additional success-check types.</li></ul></div></section>
+                <section class="detail-panel"><div class="detail-panel-heading"><h2>Automatic progression</h2><span>UMG logic</span></div><div class="detail-media"><img src="Screenshot 2026-04-07 002507.png" alt="Automatic tutorial progression logic"></div></section>
+                <section class="detail-panel" id="implementation"><div class="detail-panel-heading"><h2>Full tutorial widget</h2><span>Blueprint implementation</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/nsz4p2nb/" title="Periscope tutorial widget Blueprint" loading="lazy"></iframe></div></section>
+            </div>
+        </div>
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

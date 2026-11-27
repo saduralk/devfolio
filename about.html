@@ -3,82 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>About | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-
-	<style>
-  	img {
-    	float: left;
-    	border-radius: 50%;
-  	}
-
-  	.image {
-   	border-radius: 50%;
-   	}
-  
-   	.intro {
-    	font-size: 20px;
-    	padding-left: 20px;
-    	padding-top: 0%;
-    	float: left;
-    	text-align: center;
- 	}
-
-	.contact-top {
-		font-size: 14px;
-		text-align: right;
-		margin-left: 20px;
-		align-self: center;
-	}
-
-    </style>
 </head>
 <body>
-    
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			<a href="combatproject.html">Combat Project</a>
-
-			<!-- <a href="projectspearhead.html">Project Spearhead</a> -->
-			<a href="startempest.html">Star Tempest Studios</a>
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-			
-		</div>
-	</div>
-	<div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">Linkedin</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-	<!-- <div class="contact-top">
-		<div style="color:yellow;">Phone: (219) 588-9607</div>
-		<div>Email: karlo.sadural@gmail.com</div>
-	</div> -->
-
-    </div>
-
-		<h2><img src="download.png" width="300" height="300"></h2>
-		<div class="center">
-		<div class="intro">
-			<h2 style="color:yellow;">Phone: (219) 588-9607</h2>
-			<h2 style="color:yellow;">Email: karlo.sadural@gmail.com</h2>
-		<p>Undergrad student studying Game Design and Development at Purdue University.</p>
-		<p>Game Programmer specializing in technical scripting, systems design, client/server multiplayer architecture, function libraries.</p>
-		<p>Technical Experience in Unreal Engine C++, Blueprints, Gameplay Ability Systems, Replication.</p>
-		</div>
-		</div>
-
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a class="active" href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="about-grid">
+            <div class="about-photo"><img src="download.png" alt="Portrait of Karlo Sadural"></div>
+            <div class="about-panel">
+                <p class="section-index">05 / PROFILE</p>
+                <h1>Engineer for systems<br><em>that matter.</em></h1>
+                <p>I am a Game Design and Development student at Purdue University focused on Unreal Engine programming. I build gameplay systems, technical frameworks, and designer-facing tools with an emphasis on maintainability and clarity.</p>
+                <p>My strongest interests are serious games and simulation—turning complex operational requirements into reliable, understandable real-time experiences. My experience includes Unreal Engine C++, Blueprints, Gameplay Ability System, replication, data-driven systems, UMG, and multiplayer workflows.</p>
+                <dl class="detail-meta">
+                    <div><dt>Email</dt><dd><a href="mailto:karlo.sadural@gmail.com">karlo.sadural@gmail.com</a></dd></div>
+                    <div><dt>Phone</dt><dd>(219) 588-9607</dd></div>
+                    <div><dt>Focus</dt><dd>Systems &amp; simulation</dd></div>
+                    <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
+                </dl>
+                <div class="hero-actions"><a class="button button-primary" href="rresume.html">View resume <span>→</span></a><a class="button button-secondary" href="https://github.com/saduralk" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            </div>
+        </section>
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

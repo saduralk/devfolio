@@ -3,71 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural - Gameplay Programmer</title>
+    <title>Project Spearhead | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			
-            <a href="combatproject.html">Combat Project</a>
-
-			<a href="startempest.html">Star Tempest Studios</a>
-			<a href="projectspearhead.html">Project Spearhead</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			<a href="projectastro.html">Project Astro</a>
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Project Spearhead</h1>
-        <h3>Multiplayer Stealth Game | Unreal Engine 5 | Blueprints | C++ | Student Capstone Project | WIP <br> Role: Multiplayer Engineer</br></h3>
-<h3>Online Steam Multiplayer | Interaction System | Replicated Player Statistics | Player Skills Framework</h3>
-        <div id="media" class="section">
-<h2>Camera Trace Function</h2>
-<iframe src="https://blueprintue.com/render/awvjj9ft/" scrolling="no" allowfullscreen width="1000" height="715" frameborder="0"></iframe>
-<li>Sphere trace happens 500 pixels ahead</li>
-<li>Looks for actor with interface "Highlight"</li>
-<li>Checks bCanHighlight? (if player is in actor's collision box)</li>
-<li>Make Outline visible if true</li>
-<li>If no actors are found, all actors will be unhighlighted.</li>
-<h2>Lobby System</h2>
-<img src="SteamScreenshot.png" width="800">
-<iframe src="https://blueprintue.com/render/d524wa_j/" scrolling="no" allowfullscreen width="1000" height="715" frameborder="0"></iframe>
-<li>Every time a player joins a server, Update Player List is called.</li>
-<li>It filters through Game State -> "Player Array" which holds Player States.</li>
-<li>Player States hold information like Steam Profile Picture and Steam Username.</li>
-<li>Host player is detected as they are the zero index in the player array no matter what.</li>
-<li>Host player is above the rest of the players, only they can start the game.</li>
-<li>For chat, text is submitted into an input box. The server then sends that text and player name to all clients.</li>
-<h2>Player Statistics</h2>
-<script src="https://gist.github.com/saduralk/1aff5b1cfcc3e1a232bea348e81beeb7.js"></script>
-<li>A replicated Actor Component has been created to hold Character Stats.</li>
-<li>With this component, in multiplayer, each player and NPC has their own amount of Health, Mana, Charisma, XP, etc.</li>
-<h2>Player Skills</h2>
-<li>To set a given skill (in slots 1, 2, 3, or 4), the function should be called.</li>
-<li>It also takes an input of type "FAbilityData" which holds AbilityName, Description, and Mana Cost.</li>
-<li>When skill is set, it can be properly used (see below).</li>
-<li>It takes the given set skill, breaks open the structure, takes its AbilityName.</li>
-<li>Based on the given AbilityName, different functions can be run, allowing for fellow designer iteration.</li>
-<script src="https://gist.github.com/saduralk/a87dad9daa519c5001bc4a47dccd3b3a.js"></script>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">TEAM PROJECT · 22 MEMBERS</p>
+                <h1>Project <em>Spearhead</em></h1>
+                <p>Student capstone multiplayer engineering for Steam sessions, lobbies, replicated player statistics, text chat, interaction, and player skill systems.</p>
+                <dl class="detail-meta"><div><dt>Role</dt><dd>Multiplayer Engineer</dd></div><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Tools</dt><dd>C++ / Blueprints / Diversion</dd></div><div><dt>Network</dt><dd>Steam multiplayer</dd></div></dl>
+            </div>
+            <div class="detail-hero-media"><img src="SteamScreenshot.png" alt="Project Spearhead multiplayer lobby"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#interaction">Interaction <span>01</span></a><a href="#lobby">Lobby <span>02</span></a><a href="#stats">Statistics <span>03</span></a><a href="#skills">Skills <span>04</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="interaction"><div class="detail-panel-heading"><h2>Camera interaction trace</h2><span>Highlight system</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/awvjj9ft/" title="Camera interaction trace Blueprint" loading="lazy"></iframe><p>A sphere trace searches ahead for actors implementing the Highlight interface. Valid actors show outlines only while the player can interact with them.</p></div></section>
+                <section class="detail-panel" id="lobby"><div class="detail-panel-heading"><h2>Lobby and text chat</h2><span>Steam multiplayer</span></div><div class="detail-media"><img src="SteamScreenshot.png" alt="Steam lobby interface"></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/d524wa_d/" title="Lobby system Blueprint" loading="lazy"></iframe><p>Player joins trigger lobby refresh logic, filtering the Game State player array and reading Steam profile data. The host is identified as the first player and controls game start. Chat text and player names are transmitted from the server to clients.</p></div></section>
+                <section class="detail-panel" id="stats"><div class="detail-panel-heading"><h2>Replicated player statistics</h2><span>C++ Actor Component</span></div><div class="detail-panel-body"><p>A replicated Actor Component holds each player's health, mana, charisma, XP, and other statistics. The component separates character data from individual character Blueprints and makes state available consistently over multiplayer.</p></div></section>
+                <section class="detail-panel" id="skills"><div class="detail-panel-heading"><h2>Player skills framework</h2><span>Data-driven abilities</span></div><div class="detail-panel-body"><p>Skill functions accept structured ability data containing name, description, and mana cost. Designers can set ability slots and route a selected ability name to implementation-specific functions for iteration.</p></div></section>
+            </div>
         </div>
-    </div>
-
-
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

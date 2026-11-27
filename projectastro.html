@@ -3,69 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>Project Astro | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-			
-            <a href="combatproject.html">Combat Project</a>
-
-			<a href="startempest.html">Star Tempest Studios</a>
-			<a href="projectspearhead.html">Project Spearhead</a>
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Project Astro</h1>
-        <h3>Arcade Shooter | Unreal Engine 5 | Blueprints</h3>
-        
-        <div id="overview" class="section">
-            <h2>Project Overview</h2>
-            <p>Project Astro is an arcade shooter developed in Unreal Engine 5 using Blueprints. Created for a class project with a small team of four, this fast-paced game is designed for keyboard and mouse and utilizes a data-driven approach through Unreal’s data table system.</p>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">03 / ACADEMIC PROJECT · 4 MEMBERS</p>
+                <h1>Project <em>Astro</em></h1>
+                <p>A fast-paced keyboard-and-mouse arcade shooter built with Unreal Engine 5, Blueprints, data tables, enemy spawning, and a complete player-versus-enemy loop.</p>
+                <dl class="detail-meta"><div><dt>Role</dt><dd>Gameplay Programmer</dd></div><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Tools</dt><dd>Blueprints / GitHub</dd></div><div><dt>Genre</dt><dd>Arcade shooter</dd></div></dl>
+            </div>
+            <div class="detail-hero-media"><img src="09aaaa_3a89482f3e5e4cf79cabb179c278943b~mv2.gif" alt="Project Astro gameplay"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#overview">Overview <span>01</span></a><a href="#enemy">Enemy systems <span>02</span></a><a href="#player">Player <span>03</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="overview"><div class="detail-panel-heading"><h2>Project overview</h2><span>Core loop</span></div><div class="detail-panel-body"><div class="feature-list"><div class="feature-item"><span>01</span><h3>Fast arcade action</h3><p>Responsive keyboard-and-mouse gameplay for short, intense sessions.</p></div><div class="feature-item"><span>02</span><h3>Data-driven enemies</h3><p>Configuration supports a flexible enemy setup.</p></div><div class="feature-item"><span>03</span><h3>Dynamic spawning</h3><p>Spawning logic controls active enemy encounters and pressure.</p></div><div class="feature-item"><span>04</span><h3>Team production</h3><p>Core gameplay delivered with a four-person team.</p></div></div></div></section>
+                <section class="detail-panel" id="enemy"><div class="detail-panel-heading"><h2>Enemy spawning</h2><span>Blueprint</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/k6ipebyt/" title="Enemy spawning Blueprint" loading="lazy"></iframe></div></section>
+                <section class="detail-panel" id="player"><div class="detail-panel-heading"><h2>Player implementation</h2><span>Blueprint</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/j871uyw0/" title="Player Blueprint" loading="lazy"></iframe></div></section>
+            </div>
         </div>
-        
-        <div id="features" class="section">
-            <h2>Key Features</h2>
-            <ul>
-                <li>Developed in Unreal Engine 5 using Blueprints</li>
-                <li>Arcade-style fast-paced shooting mechanics</li>
-                <li>Data-driven design powered by Unreal Engine’s data tables</li>
-                <li>Designed for keyboard and mouse controls</li>
-                <li>Dynamic enemy AI</li>
-            </ul>
-        </div>
-        
-        <div id="media" class="section">
-
-
-<h2>Handle Enemy Spawning</h2>
-<iframe src="https://blueprintue.com/render/k6ipebyt/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-
-<h2>Player Blueprint</h2>
-<iframe src="https://blueprintue.com/render/j871uyw0/" scrolling="no" allowfullscreen width="1000" height="715" frameborder="0"></iframe>
-        </div>
-    </div>
-
-
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>

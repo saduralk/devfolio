@@ -3,97 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karlo Sadural</title>
+    <title>Gameplay Ability Combat | Karlo Sadural</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.png" type="image/png">
-    </head>
+</head>
 <body>
-    <div class="header">
-	<a href="index.html"><div class="header-title">Karlo Sadural - Technical Designer</div></a>
-        <div class="dropdown"><a href="index.html">Games</a>
-		<div class="content">
-            <a href="combatproject.html">Combat Project</a>
-			<a href="startempest.html">Star Tempest Studios</a>
-			<!-- <a href="projectspearhead.html">Project Spearhead</a> -->
-			<a href="projectastro.html">Project Astro</a>
-			<a href="deadtime.html">Dead Time</a>
-		</div>
-	</div>
-        <div class="dropdown"><a href="archive.html">Archive</a>
-		<div class="content">
-			
-			<a href="dyscharged.html">Dyscharged</a>
-			<a href="topfighter.html">Top Fighter</a>
-			
-		</div>
-	</div>
-        <a href="about.html">About</a>
-	<a href="rresume.html">Resume</a>
-	<strong><a href=https://www.linkedin.com/in/karlo-sadural/ target="_blank">LinkedIn</a>
-	<a href=https://github.com/saduralk target="_blank">GitHub</a></strong>
-
-    </div>
-    <div class="container">
-        <h1>Combat Project | Personal Project</h1>
-        <h3>Gameplay Ability Systems | Blueprints | C++ | WIP</h3>
-	<h3><small>Melee and Ranged Combat | Player vs. AI | Used Assets:</small></h3>
-	<small><strong>
-		<li>UI Icons: game-icons.net</li>
-		<li>Animations: mixamo</li>
-		<li>Niagra Particle Systems: Realistic Starter VFX Pack Vol 2 by UA Cat</li>
-		<li>Sword Trail VFX: Stylized Sword Trails VFX by SERLO</li>
-	</small></strong>
-        
-        <!-- <div id="overview" class="section">
-            <h2>Project Overview</h2>
-            <p>Volunteering as a Game Programmer on an Untitled Platformer Game at Star Tempest Studios, scripting in Blueprints.</p>
-        </div> -->
-        
-        <!-- <div id="features" class="section">
-            <h2>Key Features</h2>
-            <ul>
-                <li></strong>Designer-friendly <strong>dialogue system</strong></li>
-                <li>Scalable, component-based <strong>inventory system</strong></li>
-                <li>Movement logic for <strong>3 distinct vehicle types (Mount, Hovercraft, Snowboard)</strong></li>
-            </ul>
-        </div> -->
-        
-        <div id="media" class="section">
-            <!-- <h2>Gameplay showcase</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZetHSbXZKD8?si=W_Zcdhpg7KIwxIxU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
-
-<h2>Melee Combat</h2>
-<img src="2026-01-25 14-51-54.gif" height="400" width="800">
-
-<li>Presses input, <strong>Gameplay Ability "Axe Combo"</strong> begins.</li>
-<li>Animation montage begins--only continues if presses again.</li>
-<li>An AnimNotify displays the Niagra particle.</li>
-<li>Multi-sphere trace by channel. follows the axe's motion and applies <strong>Gameplay Effect Damage</strong> via Gameplay Tag.</li>
-<li>On death, the actor is lifted and ragdolls, disabling collision.</li>
-
-<h2>Melee Attack Combo Code</h2>
-<iframe src="https://blueprintue.com/render/r7vas14g/" scrolling="no" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-
-<h2>Death Code</h2>
-<script src="https://gist.github.com/saduralk/0bdab741f06c183f8ce7a9be5648f649.js"></script>
-
-<h2>Ranged Combat</h2>
-<img src="2026-01-25 15-28-02.gif" height="400" width="800">
-<li>For <strong>Gameplay Ability Dash</strong>, a niagra particle is simply spawned and the player is moved forward on activation.</li>
-<li><strong>Gameplay Ability Area of Effect Attack</strong> has two phases: targeting and attacking.</li>
-<li>AI simply finds player's location for target.</li>
-<li>Player is given control over targeting.</li>
-<li>Targeted area is highlighted with a <strong>decal</strong>.</li>
-<li>Niagra particle is spawned, multisphere trace by channel appears, damage is applied via <strong>Gameplay Tags</strong> to each actor.</li>
-<li>For <strong>Gameplay Ability Ranged Attack - Shoot Projectile</strong>, an <strong>animation notify</strong> plays on the animation montage.</li>
-<li>It spawns a projectile, moving directly ahead of the camera.</li>
-<h2>Area of Effect Attack Code</h2>
-<iframe src="https://blueprintue.com/render/12_y6aon/" scrolling="no" scrolling="no" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-<h2>Calculate Target for Projectile Code</h2>
-<iframe src="https://blueprintue.com/render/wo_iqofp/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-<h2>Shoot Projectile Code</h2>
-<iframe src="https://blueprintue.com/render/rubkdrri/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
-<h2>Dash Ability Code</h2>
-<iframe src="https://blueprintue.com/render/bo5tedwf/" scrolling="no" width="1000" height="715" frameborder="0" allowfullscreen></iframe>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">KS</span><span><strong>Karlo Sadural</strong><small>Game Programmer</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html#work">Work</a><a href="index.html#systems">Systems</a><a href="about.html">About</a><a href="rresume.html">Resume</a></nav>
+        <div class="header-links"><a href="https://github.com/saduralk" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/karlo-sadural/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a></div>
+    </header>
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-index">01 / PERSONAL PROJECT</p>
+                <h1>Gameplay Ability <em>Combat</em></h1>
+                <p>A multiplayer-ready combat framework using Unreal Gameplay Ability System for melee combos, ranged attacks, movement abilities, damage, and enemy deaths.</p>
+                <dl class="detail-meta">
+                    <div><dt>Role</dt><dd>Gameplay / Systems Programmer</dd></div>
+                    <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
+                    <div><dt>Tools</dt><dd>C++ / Blueprints / GAS</dd></div>
+                    <div><dt>Status</dt><dd>Work in progress</dd></div>
+                </dl>
+            </div>
+            <div class="detail-hero-media"><img src="2026-01-25 14-51-54.gif" alt="Melee combat gameplay demonstration"></div>
+        </section>
+        <div class="detail-layout">
+            <aside class="detail-sidebar" aria-label="Project sections"><a href="#overview">Overview <span>01</span></a><a href="#melee">Melee <span>02</span></a><a href="#ranged">Ranged <span>03</span></a><a href="#code">Implementation <span>04</span></a></aside>
+            <div class="detail-content">
+                <section class="detail-panel" id="overview"><div class="detail-panel-heading"><h2>Project overview</h2><span>System design</span></div><div class="detail-panel-body"><p>This personal project explores modular combat in Unreal Engine 5. Gameplay Abilities coordinate animations, costs, cooldowns, targeting, traces, effects, and AI interactions while Gameplay Tags provide a consistent damage and state interface.</p></div></section>
+                <section class="detail-panel" id="melee"><div class="detail-panel-heading"><h2>Melee combat</h2><span>Gameplay Ability</span></div><div class="detail-media"><img src="2026-01-25 14-51-54.gif" alt="Melee axe combo demonstration"></div><div class="detail-panel-body"><ol><li>Input activation begins the “Axe Combo” Gameplay Ability.</li><li>Animation montages continue through chained attacks.</li><li>Animation notifications spawn Niagara sword and impact effects.</li><li>Channel-based multi-sphere traces follow the weapon and apply Gameplay Effect damage.</li><li>Death lifts and ragdolls the target before disabling collision.</li></ol></div></section>
+                <section class="detail-panel"><div class="detail-panel-heading"><h2>Melee combo implementation</h2><span>Blueprint</span></div><div class="detail-panel-body"><iframe class="code-embed" src="https://blueprintue.com/render/r7vas14g/" title="Melee attack combo Blueprint" loading="lazy"></iframe></div></section>
+                <section class="detail-panel" id="ranged"><div class="detail-panel-heading"><h2>Ranged and area abilities</h2><span>Targeting</span></div><div class="detail-media"><img src="2026-01-25 15-28-02.gif" alt="Ranged and area-of-effect combat demonstration"></div><div class="detail-panel-body"><ul><li>Dash abilities spawn movement feedback and relocate the player.</li><li>Area abilities use target selection, decals, Niagara effects, and multi-sphere traces.</li><li>Damage is routed through Gameplay Tags and Gameplay Effects.</li><li>Projectile abilities spawn from animation notifications and travel from the camera direction.</li></ul></div></section>
+                <section class="detail-panel" id="code"><div class="detail-panel-heading"><h2>Ability implementation</h2><span>Technical breakdown</span></div><div class="detail-panel-body">
+                    <iframe class="code-embed" src="https://blueprintue.com/render/12_y6aon/" title="Area-of-effect ability Blueprint" loading="lazy"></iframe>
+                    <iframe class="code-embed" src="https://blueprintue.com/render/wo_iqofp/" title="Projectile targeting Blueprint" loading="lazy"></iframe>
+                    <iframe class="code-embed" src="https://blueprintue.com/render/rubkdrri/" title="Projectile ability Blueprint" loading="lazy"></iframe>
+                    <iframe class="code-embed" src="https://blueprintue.com/render/bo5tedwf/" title="Dash ability Blueprint" loading="lazy"></iframe>
+                </div></section>
+            </div>
+        </div>
+    </main>
+    <footer><p>© 2026 Karlo Sadural</p><p>Game programmer · Unreal Engine · Systems &amp; simulation</p></footer>
 </body>
 </html>
